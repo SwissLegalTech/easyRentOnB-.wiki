@@ -14,6 +14,8 @@ Etherium, Angular
 #### ASSETS: 
 
 #### LIBRARIES: 
+Web3js, Bootstrap, Brwoser-solc
+
     "@angular/animations": "^5.2.0",
     "@angular/common": "^5.2.0",
     "@angular/compiler": "^5.2.0",
