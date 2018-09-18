@@ -15,8 +15,6 @@ Truffle, Angular, Metamask
 #### API: 
 Etherium, Angular
 
-#### ASSETS: 
-
 #### LIBRARIES: 
 Web3js, Bootstrap, Browser-solc
 
