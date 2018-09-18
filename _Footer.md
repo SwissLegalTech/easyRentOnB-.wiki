@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/SwissLegalTech/easyRentOnB-/master/frontend/src/assets/bee.png)
