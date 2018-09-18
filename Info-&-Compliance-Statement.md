@@ -1,6 +1,10 @@
 #### LEAD
-Gregor Huber
+Gregor Huber 
+
 Phone: 0765593426
+
+
+
 
 #### TOOLS: 
 Visual Studio Code, Github, draw.io, logomkr.com
