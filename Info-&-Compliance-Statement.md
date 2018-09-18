@@ -14,7 +14,7 @@ Etherium, Angular
 #### ASSETS: 
 
 #### LIBRARIES: 
-Web3js, Bootstrap, Brwoser-solc
+Web3js, Bootstrap, Browser-solc
 
     "@angular/animations": "^5.2.0",
     "@angular/common": "^5.2.0",
@@ -47,3 +47,6 @@ Web3js, Bootstrap, Brwoser-solc
     "ts-node": "~4.1.0",
     "tslint": "~5.9.1",
     "typescript": "~2.5.3"
+
+#### COMPONENTS
+All components created at the swisslegaltech hackathon 2018 
